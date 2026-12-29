@@ -644,6 +644,71 @@ a[href="proto.html"][aria-current="page"]{color:#d8b4ff!important;text-shadow:0 
   .amethyst-home .sfe-impact div:last-child { grid-column: 1 / -1; }
 }
 </style>
+<style id="executive-folio">
+body.amethyst-home{--exec-ink:#0d2935;--exec-panel:#143746;--exec-paper:#faf9f4;--exec-muted:#c1d6d8;--exec-copper:#89dacb;--exec-rule:#385860;--amethyst-canvas:#0d2935;--amethyst-panel:#133644;--amethyst-border:#355763}
+body.amethyst-home :is(.grain,.signal-frame,.tron-line,.tron-border,.hearth-glyph){display:none!important}
+body.amethyst-home .folio,body.amethyst-home .folio *{all:revert;box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif;color:inherit}
+body.amethyst-home .folio{display:block;background:#faf9f4;color:#132f40;position:relative}
+body.amethyst-home header.folio{z-index:200;border-bottom:1px solid #ced9d7;background:white}
+body.amethyst-home .folio :is(a,summary){cursor:pointer;text-decoration:none;font-size:15px;font-weight:550;line-height:1.4}
+body.amethyst-home .folio :is(a,summary):hover{color:#006c60;text-decoration:underline;text-underline-offset:5px}
+body.amethyst-home .folio :focus-visible{outline:3px solid #b5731d;outline-offset:4px}
+body.amethyst-home .folio .frow{width:min(1180px,89%);margin:auto;display:flex;align-items:center;justify-content:space-between}
+body.amethyst-home header.folio .frow{min-height:82px}
+body.amethyst-home .folio .fbrand{font-weight:700;letter-spacing:.15em;font-size:19px}
+body.amethyst-home .folio nav{display:flex;align-items:center;gap:clamp(16px,2.4vw,40px)}
+body.amethyst-home .folio details{position:relative}
+body.amethyst-home .folio summary{display:block;list-style:none}
+.folio summary::-webkit-details-marker{display:none}
+.folio summary:after{content:'⌄';margin-left:6px}
+body.amethyst-home .folio details div{position:absolute;right:0;top:calc(100% + 13px);width:240px;border:1px solid #d4dfde;background:white;padding:10px;box-shadow:0 10px 26px #0d29351a;border-radius:6px}
+body.amethyst-home .folio details a{display:block;padding:10px}
+body.amethyst-home .folio details .compact{display:none}
+body.amethyst-home .folio .connect,body.amethyst-home .folio .factions a:first-child{background:#00695e;color:white;padding:12px 20px;border-radius:4px}
+body.amethyst-home .folio .bio{width:54%;padding:clamp(54px,6vw,95px) 0}
+body.amethyst-home .folio p{font:400 clamp(16px,1.32vw,19px)/1.62 "Segoe UI",Arial,sans-serif;max-width:510px;color:#425d64;margin:0}
+body.amethyst-home .folio .overline{color:#00695e;text-transform:uppercase;font-size:12px;font-weight:700;letter-spacing:.17em}
+body.amethyst-home .folio h1,body.amethyst-home .folio h1 i{font:400 clamp(46px,5.35vw,78px)/1.07 Georgia,serif;letter-spacing:-.05em;margin:22px 0}
+body.amethyst-home .folio h1 i{font-style:italic;color:#00695e}
+body.amethyst-home .folio .landscape{width:43%;align-self:stretch;background:url("assets/gavin-lujan-ziawolf-hero-v2.webp") 37% center/cover;margin:48px 0;border-radius:6px}
+body.amethyst-home .folio .factions{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:32px}
+body.amethyst-home .folio .factions span{margin-left:10px}
+body.amethyst-home .sfe-impact{background:#123345!important;padding:26px 5%;gap:0}
+body.amethyst-home .sfe-impact div{min-height:78px;background:none!important;border-color:#385965!important}
+body.amethyst-home .sfe-impact strong{font:400 clamp(23px,2.3vw,34px)/1.2 Georgia,serif!important;color:#fff!important}
+body.amethyst-home .sfe-impact span{font:400 14px/1.45 "Segoe UI",Arial,sans-serif!important;color:#c7d9dc!important;text-transform:none;letter-spacing:0}
+body.amethyst-home .sfe-pathways{background:#faf9f4!important;color:#15364c!important}
+body.amethyst-home .sfe-pathways :is(h2,strong){color:#15364c!important;font-family:Georgia,serif!important;font-weight:400!important}
+body.amethyst-home .sfe-pathways :is(p,small){color:#435d66!important}
+body.amethyst-home .sfe-pathway-grid a{background:white!important;border:1px solid #c6d7d6!important;box-shadow:none!important}
+body.amethyst-home .sfe-pathway-grid a:hover{border-color:#00695e!important}
+body.amethyst-home .sfe-pathways :is(.eyebrow,span){color:#00695e!important}
+body.amethyst-home :is(.gl-site-action,.gl-audio-control,.spirit-prayer){background:#103442!important;border-color:#3a6268!important;color:#f6fbfa!important}
+body.amethyst-home .spirit-prayer summary{color:#cde4e1!important}
+body.amethyst-home .section-heading h2{font-family:Georgia,serif!important;font-weight:400!important;letter-spacing:-.035em}
+@media(max-width:940px){
+body.amethyst-home .folio nav .wide{display:none}
+body.amethyst-home .folio details .compact{display:block}
+body.amethyst-home .folio .factions{gap:16px}
+body.amethyst-home .folio .factions a{font-size:14px}
+}
+@media(max-width:760px){
+body.amethyst-home header.folio .frow{min-height:66px}
+body.amethyst-home .folio .fbrand{font-size:clamp(12px,3.5vw,17px);letter-spacing:.09em}
+body.amethyst-home .folio nav :is(a,summary){font-size:14px}
+body.amethyst-home .folio#top .frow{display:block;padding-bottom:30px}
+body.amethyst-home .folio .bio{width:100%;padding:42px 0 28px}
+body.amethyst-home .folio .landscape{width:100%;aspect-ratio:1.95;margin:0}
+body.amethyst-home .folio h1,body.amethyst-home .folio h1 i{font-size:clamp(34px,10.6vw,62px)}
+body.amethyst-home .folio .factions a:first-child{padding:12px}
+body.amethyst-home .folio .factions span{margin-left:3px}
+body.amethyst-home .folio .overline{font-size:10px}
+}
+body.amethyst-home .consent-panel{background:#102e3a;border:1px solid #7baba6;border-radius:6px;box-shadow:0 8px 28px #0d293525}
+body.amethyst-home .consent-panel button{background:transparent;border:1px solid #89dacb;color:white;border-radius:3px;font:600 13px "Segoe UI",sans-serif;letter-spacing:0;text-transform:none}
+body.amethyst-home .consent-panel button:hover{background:#00695e}
+body.amethyst-home .consent-panel strong{color:#a8eddf;font:600 14px "Segoe UI",sans-serif;letter-spacing:.04em}
+</style>
 </head>
 <body class="amethyst-home">
 
@@ -653,43 +718,33 @@ a[href="proto.html"][aria-current="page"]{color:#d8b4ff!important;text-shadow:0 
 </div>
 <div class="signal-frame" aria-hidden="true">
 </div>
-<header class="site-header">
-<a class="brand" href="#top">
-<span class="mark nm-zia-mark" aria-hidden="true">
-<svg viewBox="0 0 100 100" role="img">
-<path class="nm-outline" d="M3.2 .2 66 .7 97.8 0l.3 8.7-.6.1 2.3 79-59.1 .6c-.4 .8-.2 2.4 1.5 3.8l-28-.2-.1 7.9L0 99.6 3 4.1z"/>
-<g class="zia-symbol">
-<circle cx="51" cy="43" r="11.5"/>
-<path d="M46.5 31.5V16M49.5 31.5V13M52.5 31.5V13M55.5 31.5V16M46.5 54.5V70M49.5 54.5V73M52.5 54.5V73M55.5 54.5V70M39.5 38.5H24M39.5 41.5H21M39.5 44.5H21M39.5 47.5H24M62.5 38.5H78M62.5 41.5H81M62.5 44.5H81M62.5 47.5H78"/>
-</g>
-</svg>
-</span>
-<span>GAVIN LUJAN<small>PUBLIC-SERVICE TECHNOLOGY · CYBERSECURITY · RESPONSIBLE AI</small>
-</span>
-</a>
+<header class="folio"><div class="frow">
+<a class="fbrand" href="#top">GAVIN LUJAN</a>
 <nav aria-label="Primary navigation">
-<a href="#executive-focus">Leadership</a>
-<a href="sec-intel.html">Intelligence</a>
-<a href="projects.html">Projects</a>
-<a href="blog.html">Briefs</a>
-<a href="resume.html">Résumé</a>
-<a href="time-machine.html">Time Machine</a>
-<a class="amethyst-archive" href="legacy-2026.html">Legacy 2026 Site Archive</a>
-<a class="nav-cta" href="#contact">Connect</a>
-</nav>
-</header>
+<a class="wide" href="#executive-focus">Leadership</a>
+<a href="consulting.html">Consulting</a>
+<a class="wide" href="projects.html">Projects</a>
+<a class="wide" href="resume.html">Résumé</a>
+<details id="more-links"><summary>More</summary><div>
+<a class="compact" href="#executive-focus">Leadership</a><a class="compact" href="projects.html">Projects</a><a class="compact" href="resume.html">Résumé</a>
+<a href="sec-intel.html">Intelligence</a><a href="blog.html">Briefs</a><a href="time-machine.html">Time Machine</a><a href="legacy-2026.html">Legacy 2026 Site Archive</a><a class="compact" href="#contact">Connect</a>
+</div></details>
+<a class="wide connect" href="#contact">Connect</a>
+</nav></div></header>
+<script>
+(()=>{const menu=document.getElementById('more-links');
+document.addEventListener('click',e=>{if(!menu.contains(e.target)||e.target.closest('a'))menu.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});
+menu.addEventListener('focusout',e=>{if(e.relatedTarget&&!menu.contains(e.relatedTarget))menu.open=false})})();
+</script>
 <main id="main-content">
-<section id="top" class="amethyst-hero" aria-labelledby="home-title">
-  <div class="amethyst-hero-copy">
-    <p class="amethyst-kicker">New Mexico public-sector CIO</p>
-    <h1 id="home-title">Govern risk. Build public trust.</h1>
-    <p class="amethyst-lede">Gavin Lujan brings 25 years of technology experience to public-sector leadership, cybersecurity, infrastructure modernization, and responsible AI. He holds CISSP and CCSP certifications and is rooted in Española, New Mexico.</p>
-    <div class="amethyst-actions">
-      <a href="resume.html">View executive record</a>
-      <a href="projects.html">Explore current work</a>
-    </div>
-  </div>
-</section>
+<section id="top" class="folio" aria-labelledby="home-title"><div class="frow">
+<div class="bio"><p class="overline">New Mexico public-sector CIO</p>
+<h1 id="home-title">Govern risk.<br><i>Build public trust.</i></h1>
+<p>I'm Gavin Lujan, a technology executive from Española, New Mexico. I help public institutions modernize infrastructure, manage cyber risk and use AI responsibly.</p>
+<div class="factions"><a href="consulting.html">Consulting services <span>↗</span></a><a href="resume.html">Executive résumé</a></div></div>
+<div class="landscape" role="img" aria-label="Golden wolf emblem over a New Mexico mesa at dusk"></div>
+</div></section>
 <section class="sfe-impact" aria-label="Selected executive impact">
 <div><strong>25+</strong><span>Years leading technology</span></div>
 <div><strong>2× CIO</strong><span>New Mexico public service</span></div>
