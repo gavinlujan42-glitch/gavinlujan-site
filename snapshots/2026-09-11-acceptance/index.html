@@ -72,11 +72,22 @@ body{padding-bottom:5.75rem}
 </style><style id="hero-triptych-refinement">
 .story-hero .hero-triptych{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(320px,.82fr);gap:clamp(.8rem,1.4vw,1.25rem);width:min(1420px,calc(100% - clamp(2rem,6vw,7rem)));margin:0 auto;align-items:stretch}.story-hero .hero-primary-screen{position:relative;min-height:clamp(610px,58vw,790px);aspect-ratio:1/1;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(1.5rem,4vw,4rem);overflow:hidden;border:1px solid rgba(102,235,223,.38);background:linear-gradient(180deg,rgba(2,10,13,.1) 15%,rgba(2,8,10,.95) 86%);box-shadow:0 24px 80px rgba(0,0,0,.42),inset 0 0 80px rgba(10,37,40,.18)}.story-hero .hero-primary-screen:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 35%,transparent 0 23%,rgba(0,0,0,.18) 45%,rgba(0,0,0,.72) 100%);pointer-events:none}.story-hero .hero-primary-screen>*{position:relative;z-index:1}.story-hero .hero-side-stack{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:clamp(.8rem,1.4vw,1.25rem);min-width:0}.story-hero .hero-side-screen{position:relative;min-height:0;height:100%;overflow:hidden;border:1px solid rgba(102,235,223,.3);background:linear-gradient(145deg,rgba(4,16,19,.96),rgba(3,8,11,.93));box-shadow:0 20px 50px rgba(0,0,0,.35)}.story-hero .framework-command-deck{width:auto;margin:0;padding:clamp(1rem,2vw,1.55rem)}.hero-panel-controls,.framework-deck-controls,.signal-deck-controls{display:flex;align-items:center;gap:.55rem}.hero-panel-controls button,.framework-deck-controls button,.signal-deck-controls button{min-width:2.35rem;min-height:2.1rem;border:1px solid rgba(105,231,255,.42);background:rgba(3,14,17,.86);color:#c9fbff;font:800 .62rem ui-monospace,monospace;letter-spacing:.08em;cursor:pointer}.hero-panel-controls button:hover,.hero-panel-controls button:focus-visible,.framework-deck-controls button:hover,.framework-deck-controls button:focus-visible,.signal-deck-controls button:hover,.signal-deck-controls button:focus-visible{border-color:#69e7ff;background:#0b3135;color:#fff;outline:none;box-shadow:0 0 18px rgba(105,231,255,.22)}.signal-deck-head{display:flex;justify-content:space-between;gap:1rem;padding:1rem 1.15rem;border-bottom:1px solid rgba(105,231,255,.17);color:#92f3ff;font:800 .58rem ui-monospace,monospace;letter-spacing:.14em}.signal-deck-slides{position:relative;min-height:245px;height:calc(100% - 92px)}.signal-deck-slide{position:absolute;inset:0;display:grid;grid-template-columns:minmax(110px,.42fr) 1fr;align-items:center;gap:1rem;padding:clamp(1rem,2vw,1.5rem);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}.signal-deck-slide.is-active{opacity:1;visibility:visible;transform:none}.wolf-zia-mark svg{width:100%;filter:drop-shadow(0 0 16px rgba(72,230,222,.3))}.wolf-zia-mark circle,.wolf-zia-mark .zia-rays{fill:none;stroke:#58dce5;stroke-width:5;stroke-linecap:square}.wolf-zia-mark .wolf-head{fill:#010506;stroke:#f0a83b;stroke-width:2.4}.signal-deck-copy small{display:block;color:#e4ad43;font:800 .55rem ui-monospace,monospace;letter-spacing:.13em}.signal-deck-copy b{display:block;margin:.65rem 0;color:#fff;font:800 clamp(1.05rem,1.7vw,1.55rem)/1.08 "Josefin Sans",sans-serif;letter-spacing:.04em}.signal-deck-copy p{margin:0;color:rgba(225,241,241,.7);font-size:.75rem;line-height:1.5}.signal-metric{display:grid;place-content:center;aspect-ratio:1;border:1px solid rgba(228,173,67,.5);background:radial-gradient(circle,rgba(228,173,67,.16),transparent 68%);text-align:center}.signal-metric strong{color:#fff;font:900 clamp(1.8rem,4vw,3.5rem)/1 ui-monospace,monospace}.signal-metric span{margin-top:.5rem;color:#e4ad43;font:800 .52rem ui-monospace,monospace;letter-spacing:.12em}.signal-deck-controls{position:absolute;left:1rem;right:1rem;bottom:.85rem}.signal-deck-progress{flex:1;height:2px;background:rgba(105,231,255,.13);overflow:hidden}.signal-deck-progress i{display:block;width:100%;height:100%;background:linear-gradient(90deg,#58dce5,#e4ad43);transform-origin:left}@keyframes signalDeckProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}.story-hero .hero-foot{position:relative;z-index:2;width:min(1420px,calc(100% - clamp(2rem,6vw,7rem)));margin:1rem auto 0}@media(max-width:980px){.story-hero .hero-triptych{grid-template-columns:1fr}.story-hero .hero-primary-screen{aspect-ratio:auto;min-height:680px}.story-hero .hero-side-stack{grid-template-columns:1fr 1fr;grid-template-rows:none}.signal-deck-slide{grid-template-columns:100px 1fr}}@media(max-width:700px){.story-hero .hero-triptych{width:calc(100% - 1.25rem)}.story-hero .hero-primary-screen{min-height:650px;padding:1.25rem}.story-hero .hero-side-stack{grid-template-columns:1fr}.signal-deck-slides{min-height:270px}.story-hero .hero-foot{width:calc(100% - 1.25rem)}}@media(prefers-reduced-motion:reduce){.signal-deck-slide{transition:none}.signal-deck-progress i{animation:none!important}}
 </style>
+<link rel="stylesheet" href="/assets/nm-folio.css"><script defer src="/assets/nm-folio.js"></script>
 </head>
-<body>
+<body data-nm="tool">
 
 
 <a class="skip-link" href="#main-content">Skip to main content</a>
+<div id="nm-mast" role="banner"><div class="nm-line">
+<a class="nm-name" href="/" aria-label="Gavin Lujan home"><svg viewBox="0 0 42 36" width="38" height="34" fill="none" aria-hidden="true"><circle cx="26" cy="10" r="6" fill="#c67931"/><path d="M1 25 14 10l10 12 5-6 12 10M2 30q9-4 19 0t19-1" stroke="#06695e" stroke-width="2.5"/></svg>GAVIN LUJAN</a>
+<div role="navigation" aria-label="Primary navigation" class="nm-links">
+<a class="nm-lg" href="/#executive-focus">Leadership</a><a href="/consulting.html">Consulting</a><a class="nm-lg" href="/projects.html">Projects</a><a class="nm-lg" href="/blog.html">Briefs</a><a class="nm-lg" href="/resume.html">Résumé</a>
+<details><summary>More</summary><div class="nm-menu">
+<a class="nm-sm" href="/#executive-focus">Leadership</a><a class="nm-sm" href="/projects.html">Projects</a><a class="nm-sm" href="/blog.html">Briefs</a><a class="nm-sm" href="/resume.html">Résumé</a>
+<a href="/water-research.html">New Mexico water</a><a href="/sec-intel.html">Security intelligence</a><a href="/field-manual.html">Field manual</a><a href="/education.html">Education</a><a href="/briefs-archive.html">Brief archive</a><a href="/time-machine.html">Time Machine</a><a href="/legacy-2026.html">Legacy 2026 Site Archive</a><a class="nm-sm" href="/#contact">Connect</a>
+</div></details><a class="nm-lg nm-contact" href="/#contact">Connect</a>
+</div></div></div>
+
 <div class="grain" aria-hidden="true">
 </div>
 <div class="signal-frame" aria-hidden="true">
@@ -86,45 +97,7 @@ body{padding-bottom:5.75rem}
 <div class="wisdom-card"><div class="wisdom-meta"><span>8 · 8 · 2026</span><span class="wisdom-root" data-wisdom-root>ROOT · 01</span></div>
 <p data-wisdom-quote>With gratitude to Mother Earth, Great Spirit, the One — and whatever name we give the greater mystery. Thank you for the time, the work, the people, and the opportunity to serve.</p>
 <div class="wisdom-status"><span data-wisdom-count>01 / 13</span><i aria-hidden="true"></i><span data-wisdom-art-name>HIGH DESERT DAWN</span></div></div></section>
-<header class="site-header">
-<a class="brand" href="#top">
-<span class="mark nm-zia-mark" aria-hidden="true">
-<svg viewBox="0 0 100 100" role="img">
-<path class="nm-outline" d="M3.2 .2 66 .7 97.8 0l.3 8.7-.6.1 2.3 79-59.1 .6c-.4 .8-.2 2.4 1.5 3.8l-28-.2-.1 7.9L0 99.6 3 4.1z"/>
-<g class="zia-symbol">
-<circle cx="51" cy="43" r="11.5"/>
-<path d="M46.5 31.5V16M49.5 31.5V13M52.5 31.5V13M55.5 31.5V16M46.5 54.5V70M49.5 54.5V73M52.5 54.5V73M55.5 54.5V70M39.5 38.5H24M39.5 41.5H21M39.5 44.5H21M39.5 47.5H24M62.5 38.5H78M62.5 41.5H81M62.5 44.5H81M62.5 47.5H78"/>
-</g>
-</svg>
-</span>
-<span>GAVIN LUJAN<small>CYBERSECURITY · AI · EXECUTIVE TECHNOLOGY LEADERSHIP</small>
-</span>
-</a>
-<nav aria-label="Primary navigation">
-<a href="#executive-focus">Leadership</a>
-<a href="#soc-center">Cyber Operations</a>
-<a href="projects.html">Projects</a>
-<a href="blog.html">Briefs</a>
-<a href="sec-intel.html">SEC INTEL</a>
-<a href="ai-hpc-dashboard.html">AI/HPC</a>
-<a href="v3.html" data-zia-v3-toggle>ZIA V3</a>
-<a href="baseline.html">Baseline</a>
-<a href="resume.html">Résumé</a>
-<details class="nav-resources">
-<summary>Explore</summary>
-<div class="nav-menu">
-<a href="#story">Story</a>
-<a href="#signal-feed">Cyber Signal</a>
-<a href="#journey">Journey</a>
-<a href="#matrix">Capabilities</a>
-<a href="#method">Method</a>
-<a href="field-manual.html">Field Manual</a>
-<a href="education.html">Education</a>
-</div>
-</details>
-<a class="nav-cta" href="#contact">Connect</a>
-</nav>
-</header>
+<div class="nm-sub"><a href="#top">Back to top</a><a href="#executive-focus">Leadership</a><a href="#soc-center">Cyber Operations</a><a href="ai-hpc-dashboard.html">AI/HPC</a><a href="v3.html">ZIA V3</a><a href="baseline.html">Baseline</a><a href="#story">Story</a><a href="#signal-feed">Cyber Signal</a><a href="#journey">Journey</a><a href="#matrix">Capabilities</a><a href="#method">Method</a><a href="#contact">Connect</a></div>
 <main id="main-content">
 <div id="top"></div><section class="hero story-hero">
 <div class="hero-security-grid" aria-hidden="true">

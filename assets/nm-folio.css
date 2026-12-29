@@ -1,0 +1,89 @@
+/* Shared masthead and reading styles for Gavin Lujan */
+#nm-mast,#nm-mast :is(a,div,details,summary){all:revert;box-sizing:border-box;color:#15364c;font:500 15px/1.45 "Segoe UI",Arial,sans-serif;letter-spacing:normal;text-transform:none;text-align:left;white-space:normal}
+#nm-mast{display:block;position:relative;z-index:9010;background:#fff;border-bottom:1px solid #d9e2df;width:100%;isolation:isolate;flex:none;grid-column:1/-1}
+#nm-mast .nm-line,#nm-mast .nm-links,#nm-mast .nm-name{display:flex;align-items:center;gap:clamp(16px,2vw,32px)}
+#nm-mast .nm-line{max-width:1240px;width:90%;margin:auto;min-height:80px;justify-content:space-between}
+#nm-mast .nm-name{font-weight:700;font-size:18px;letter-spacing:.145em;gap:11px;white-space:nowrap}
+#nm-mast svg{width:38px;height:34px;fill:none}
+#nm-mast circle{fill:#c67931}
+#nm-mast path{stroke:#06695e;stroke-width:2.5}
+#nm-mast a,#nm-mast summary{display:block;text-decoration:none;cursor:pointer;font-weight:600;padding:10px 0}
+#nm-mast :is(a,summary):hover,#nm-mast a[aria-current]{color:#00695e;text-decoration:underline;text-underline-offset:6px}
+#nm-mast :focus-visible{outline:3px solid #b25e1a;outline-offset:3px}
+#nm-mast details{position:relative;display:block}
+#nm-mast summary{list-style:none}
+#nm-mast summary::-webkit-details-marker{display:none}
+#nm-mast summary:after{content:'⌄';margin-left:6px}
+#nm-mast .nm-menu{position:absolute;right:0;top:100%;width:min(264px,90vw);max-height:calc(100dvh - 92px);overflow:auto;background:#fff;box-shadow:0 12px 30px #09263326;border:1px solid #d5e1df;border-radius:6px;padding:10px}
+#nm-mast .nm-menu a{padding:10px 12px}
+#nm-mast .nm-contact{padding:11px 19px;background:#00695e;color:white;border-radius:4px}
+#nm-mast .nm-sm{display:none}
+@media(max-width:970px){#nm-mast .nm-lg{display:none}#nm-mast .nm-sm{display:block}#nm-mast .nm-line{min-height:68px}}
+@media(max-width:550px){#nm-mast .nm-name{font-size:clamp(12px,3.6vw,17px);letter-spacing:.08em;gap:6px}#nm-mast svg{width:26px}#nm-mast :is(a,summary){font-size:14px}#nm-mast .nm-line,#nm-mast .nm-links{gap:12px}}
+@media(max-width:360px){#nm-mast svg{display:none}}
+@media print{#nm-mast,.nm-sub{display:none!important}}
+body[data-nm] :is(.grain,.signal-frame){display:none!important}
+body[data-nm] .nm-sub{background:#edf3f1;color:#13584f;padding:10px 5%;font:600 14px/1.5 "Segoe UI",sans-serif;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center}
+body[data-nm] .nm-sub a{font:inherit;color:inherit;text-transform:none;text-decoration:underline;text-underline-offset:3px}
+@media screen{
+body[data-nm="paper"],body[data-nm="paper"] main{background:#faf9f4!important;color:#173545!important;font:400 17px/1.72 "Segoe UI",Arial,sans-serif}
+body[data-nm="paper"]{--bg:#faf9f4;--panel:white;--ink:#15364c;--muted:#435c64;--line:#c6d7d6;--a:#00695e;--gold:#89501f;--b:#faf9f4;--p:white;--l:#c6d7d6;--i:#15364c;--m:#435c64;--t:#00695e;--r:#a4352d;--o:#8f4e16;--g:#00695e;--y:#745212}
+body[data-nm="paper"] main :is(section,article,.card,.panel,.box,.hero,.tile,table,th,td,details,blockquote,pre,code,.item,.stat,.row,.metric,.note,.callout,.source,.brief,.wrap,.w){background:transparent!important;border-color:#cfddda!important;box-shadow:none!important}
+body[data-nm="paper"] main :is(.card,.panel,.box,.tile,th,details,.item,.stat,.metric,.note,.callout,.brief){background:white!important;border-radius:6px!important}
+body[data-nm="paper"] main :is(h1,h2,h3,h4,p,b,strong,small,span,div,li,td,th,summary,em,blockquote,pre,code,time,label,dt,dd){color:#243f4c!important;text-shadow:none!important}
+body[data-nm="paper"] main :is(.tag,.badge,.pill,.chip,.status,.label,.k,.kicker,.eyebrow,.meta){background:#e6f1ed!important;color:#065e54!important}
+body[data-nm="paper"] main :is(.k,.eyebrow,.meta,.kicker){background:none!important}
+body[data-nm="paper"] main a{color:#00695e!important;background:transparent!important;text-underline-offset:3px}
+body[data-nm="paper"] main :is(h1,h2,h3){color:#15364c!important;font-family:Georgia,serif!important;font-weight:400!important;line-height:1.14!important;letter-spacing:-.03em!important}
+body[data-nm="paper"] main h1{font-size:clamp(35px,4.6vw,64px)!important;text-wrap:balance}
+body[data-nm="paper"] main :is(h2,h3){text-wrap:pretty}
+body[data-nm="paper"] main .hero{padding-block:clamp(36px,5vw,72px) 32px!important;min-height:0!important}
+body[data-nm="paper"] main :is(button,input,select,textarea){background:white;color:#16394b;border:1px solid #77978e}
+body[data-nm="paper"] footer{background:#103340!important;color:white!important}
+body[data-nm="paper"] footer a{color:#98e2d5!important}
+body[data-nm="ink"]{background:#102d3b!important;--bg:#102d3b;--panel:#143746;--line:#385860;--gold:#efc796;--turq:#8be1d1}
+body[data-nm="ink"] main :is(h1,h2),body[data-nm="resume"] .name{font-family:Georgia,serif!important;font-weight:400!important;letter-spacing:-.035em!important;text-transform:none!important;text-shadow:none!important}
+body[data-nm="ink"] main h1{font-size:clamp(38px,5vw,72px)!important;line-height:1.08!important}
+body[data-nm="ink"] main :is(.projects-hero,.blog-hero,.manual-hero,.edu-hero,.article-hero,.hero){background:#103340!important;min-height:0!important;padding-block:clamp(44px,6vw,88px)!important;color:#fff!important}
+body[data-nm="ink"] main :is(.projects-hero,.blog-hero,.manual-hero,.edu-hero,.article-hero,.hero) h1{color:#fff!important}
+body[data-nm="ink"] main h1 span{color:#a0e5d7!important;font:italic 1em Georgia,serif!important;letter-spacing:inherit!important}
+}
+body.amethyst-home #top.nm-valley{display:block;position:relative;background:linear-gradient(90deg,#061e29f5 0%,#092632cf 30%,#08253357 58%,transparent 83%),url(northern-new-mexico.webp) 50% 53%/cover;color:#fff;padding:clamp(68px,7vw,115px) 0;border:0}
+body.amethyst-home .nm-intro{width:min(1240px,90%);margin:auto}
+body.amethyst-home .nm-intro p{font:400 clamp(17px,1.3vw,20px)/1.59 "Segoe UI",Arial,sans-serif;max-width:510px;color:#f6faf9;margin:0;text-wrap:pretty}
+body.amethyst-home .nm-intro .nm-kicker{font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:.16em;color:#ffda9f}
+body.amethyst-home .nm-intro h1,body.amethyst-home .nm-intro h1 i{font:400 clamp(54px,6.3vw,92px)/1.02 Georgia,serif;letter-spacing:-.05em;margin:22px 0;color:white;text-transform:none}
+body.amethyst-home .nm-intro h1 i{font-style:italic;color:#fff1d2}
+.nm-intro .nm-actions{display:flex;align-items:center;gap:26px;margin-top:32px;flex-wrap:wrap}
+body.amethyst-home .nm-actions a{font:600 16px "Segoe UI",Arial,sans-serif;color:white;text-decoration:underline;text-underline-offset:5px}
+body.amethyst-home .nm-actions a:first-child{background:#f5faf6;color:#0b463f;padding:15px 21px;border-radius:4px;text-decoration:none}
+.nm-actions span{margin-left:12px}
+body.amethyst-home .nm-actions a:hover{color:#ffd492}
+body.amethyst-home .nm-actions a:first-child:hover{background:#c0eee3;color:#0d3540}
+@media(max-width:760px){
+body.amethyst-home #top.nm-valley{padding:42px 0 40vw;background:linear-gradient(180deg,#09232e 0%,#09232e 53%,#09232edb 65%,transparent 84%),url(northern-new-mexico.webp) center bottom/100% auto no-repeat,#09232e}
+body.amethyst-home .nm-intro h1,body.amethyst-home .nm-intro h1 i{font-size:clamp(37px,10.7vw,68px)}
+body.amethyst-home .nm-intro .nm-kicker{font-size:10px}
+body.amethyst-home .nm-actions a{font-size:14px}
+body.amethyst-home .nm-actions a:first-child{padding:13px}
+.nm-intro .nm-actions{gap:16px;margin-top:22px}
+}
+
+#nm-mast svg{display:block;flex:none;position:static;background:none}
+@media(max-width:360px){#nm-mast svg{display:none}}
+.nm-history{padding:14px 5%;background:#eff4f2;color:#143846;font:600 15px/1.55 "Segoe UI",sans-serif}
+.nm-history summary{cursor:pointer}
+.nm-history div{background:white!important;color:#213945!important;border-bottom:1px solid #ccdcd8!important;margin-top:8px}
+.nm-history a{color:#00695e!important}
+@media screen{
+body[data-nm="paper"] main .meta :is(span,time),body[data-nm="paper"] main time{color:#23454c!important;background:#e6f1ed!important}
+body[data-nm="paper"] main :is(.sev1,.sev2,.sev3){border:1px solid currentColor!important}
+body[data-nm="paper"] main .sev1{color:#932d2d!important;background:#fff0eb!important}
+body[data-nm="paper"] main .sev2{color:#7c451a!important;background:#ffefd7!important}
+body[data-nm] :is(.vision-ring,.vision-field){opacity:.55}
+body[data-nm="ink"] main .hero-foot span{color:#c6d9db!important}
+body[data-nm="paper"] main{overflow-wrap:anywhere}
+body[data-nm="paper"] main :is(pre,table){max-width:100%;overflow:auto}
+body[data-nm="paper"] main table{display:block}
+body[data-nm="paper"] main :is(.eyebrow,.k,.kicker){color:#056050!important}
+}
